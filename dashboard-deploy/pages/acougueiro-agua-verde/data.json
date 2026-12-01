@@ -1,952 +1,900 @@
 {
   "cliente": "Bar do Açougueiro — Água Verde",
   "periodo": {
-    "start": "2026-09-01",
-    "end": "2026-09-30"
+    "start": "2026-11-01",
+    "end": "2026-11-30"
   },
-  "gerado_em": "2026-10-05T09:00:37.426112",
+  "gerado_em": "2026-12-01T06:00:25.826989",
   "consolidado": {
-    "spend": 2016.21,
-    "reach": 85707,
-    "impressions": 151610,
-    "clicks": 5621,
-    "meta_spend": 1499.24,
-    "google_spend": 516.97
+    "spend": 2250.14,
+    "reach": 101561,
+    "impressions": 201169,
+    "clicks": 6199,
+    "meta_spend": 1738.49,
+    "google_spend": 511.65
   },
   "meta": {
-    "spend": 1499.24,
-    "reach": 85707,
-    "impressions": 138234,
-    "clicks": 5064,
-    "cpm": 10.85,
-    "cpc": 0.3,
-    "ctr": 3.66,
-    "frequency": 1.61,
+    "spend": 1738.49,
+    "reach": 101561,
+    "impressions": 182363,
+    "clicks": 5527,
+    "cpm": 9.53,
+    "cpc": 0.31,
+    "ctr": 3.03,
+    "frequency": 1.8,
     "campaigns": [
       {
         "name": "[CBO] [TOPO DE FUNIL] [TRAFEGO]",
         "objective": "LINK_CLICKS",
-        "spend": 208.95,
-        "reach": 19811,
-        "impressions": 23395,
-        "clicks": 1205,
-        "ctr": 5.15,
-        "cpc": 0.17,
+        "spend": 210.94,
+        "reach": 16153,
+        "impressions": 21020,
+        "clicks": 1047,
+        "ctr": 4.98,
+        "cpc": 0.2,
         "result_label": "Cliques",
-        "result_qty": 1087,
-        "result_cpr": 0.19
+        "result_qty": 754,
+        "result_cpr": 0.28
       },
       {
         "name": "[PROMO DOMINGO] [LEADS]",
         "objective": "OUTCOME_LEADS",
-        "spend": 215.39,
-        "reach": 8134,
-        "impressions": 14113,
-        "clicks": 544,
-        "ctr": 3.85,
-        "cpc": 0.4,
+        "spend": 178.85,
+        "reach": 6553,
+        "impressions": 10589,
+        "clicks": 363,
+        "ctr": 3.43,
+        "cpc": 0.49,
         "result_label": "Leads",
-        "result_qty": 13,
-        "result_cpr": 16.57
+        "result_qty": 7,
+        "result_cpr": 25.55
       },
       {
         "name": "[HAPPY HOUR 3.0] [ENGAJAMENTO]",
         "objective": "OUTCOME_ENGAGEMENT",
-        "spend": 209.78,
-        "reach": 41043,
-        "impressions": 55287,
-        "clicks": 1227,
-        "ctr": 2.22,
-        "cpc": 0.17,
+        "spend": 211.88,
+        "reach": 51321,
+        "impressions": 74298,
+        "clicks": 1430,
+        "ctr": 1.92,
+        "cpc": 0.15,
         "result_label": "Engajamentos",
-        "result_qty": 30763,
+        "result_qty": 38888,
         "result_cpr": 0.01
-      },
-      {
-        "name": "[ALMOÇO FDS] [RESERVAS]",
-        "objective": "OUTCOME_LEADS",
-        "spend": 175.02,
-        "reach": 6726,
-        "impressions": 9566,
-        "clicks": 638,
-        "ctr": 6.67,
-        "cpc": 0.27,
-        "result_label": "Leads",
-        "result_qty": 13,
-        "result_cpr": 13.46
       },
       {
         "name": "[NIVER] [RESERVAS]",
         "objective": "OUTCOME_LEADS",
-        "spend": 120.57,
-        "reach": 3661,
-        "impressions": 5720,
-        "clicks": 204,
-        "ctr": 3.57,
-        "cpc": 0.59,
+        "spend": 150.02,
+        "reach": 4362,
+        "impressions": 7042,
+        "clicks": 184,
+        "ctr": 2.61,
+        "cpc": 0.82,
         "result_label": "Leads",
-        "result_qty": 6,
-        "result_cpr": 20.09
+        "result_qty": 3,
+        "result_cpr": 50.01
       },
       {
         "name": "[CARNE DE ONÇA 2.0] [RESERVAS]",
         "objective": "OUTCOME_LEADS",
-        "spend": 212.43,
-        "reach": 6328,
-        "impressions": 9899,
-        "clicks": 355,
-        "ctr": 3.59,
-        "cpc": 0.6,
+        "spend": 180.07,
+        "reach": 3942,
+        "impressions": 6203,
+        "clicks": 247,
+        "ctr": 3.98,
+        "cpc": 0.73,
         "result_label": "Leads",
-        "result_qty": 9,
-        "result_cpr": 23.6
+        "result_qty": 7,
+        "result_cpr": 25.72
       },
       {
         "name": "[OPEN WINE] [RESERVAS]",
         "objective": "OUTCOME_LEADS",
-        "spend": 155.16,
-        "reach": 4997,
-        "impressions": 7315,
-        "clicks": 239,
-        "ctr": 3.27,
-        "cpc": 0.65,
+        "spend": 149.94,
+        "reach": 5868,
+        "impressions": 8231,
+        "clicks": 317,
+        "ctr": 3.85,
+        "cpc": 0.47,
         "result_label": "Leads",
-        "result_qty": 3,
-        "result_cpr": 51.72
+        "result_qty": 6,
+        "result_cpr": 24.99
       },
       {
-        "name": "[CHURRASCADA 07/SET] [RESERVAS]",
+        "name": "[CHURRASCADA 01/11] [RESERVAS]",
         "objective": "OUTCOME_LEADS",
-        "spend": 150.0,
-        "reach": 6635,
-        "impressions": 10357,
-        "clicks": 543,
-        "ctr": 5.24,
-        "cpc": 0.28,
+        "spend": 7.88,
+        "reach": 642,
+        "impressions": 691,
+        "clicks": 40,
+        "ctr": 5.79,
+        "cpc": 0.2,
         "result_label": "Leads",
-        "result_qty": 19,
-        "result_cpr": 7.89
+        "result_qty": 0,
+        "result_cpr": 0
       },
       {
-        "name": "[2 FESTIVAL PASTRAMI] [RESERVAS]",
-        "objective": "OUTCOME_LEADS",
-        "spend": 51.94,
-        "reach": 1919,
-        "impressions": 2582,
-        "clicks": 109,
-        "ctr": 4.22,
-        "cpc": 0.48,
-        "result_label": "Leads",
-        "result_qty": 4,
-        "result_cpr": 12.98
+        "name": "[REVEILLON 2027] [VENDAS]",
+        "objective": "OUTCOME_SALES",
+        "spend": 498.95,
+        "reach": 10785,
+        "impressions": 31120,
+        "clicks": 1051,
+        "ctr": 3.38,
+        "cpc": 0.47,
+        "result_label": "Vendas",
+        "result_qty": 33,
+        "result_cpr": 15.12
+      },
+      {
+        "name": "[FESTIVAL PAO COM BOLINHO] [ENGAJAMENTO]",
+        "objective": "OUTCOME_ENGAGEMENT",
+        "spend": 149.96,
+        "reach": 12445,
+        "impressions": 23169,
+        "clicks": 848,
+        "ctr": 3.66,
+        "cpc": 0.18,
+        "result_label": "Engajamentos",
+        "result_qty": 1036,
+        "result_cpr": 0.14
       }
     ],
     "ads": [
       {
         "name": "VIDEO HAPPY HOUR",
         "campaign": "[CBO] [TOPO DE FUNIL] [TRAFEGO]",
-        "spend": 208.95,
-        "impressions": 23395,
-        "clicks": 1205,
-        "ctr": 5.15,
-        "cpc": 0.17,
-        "frequency": 1.18,
+        "spend": 210.94,
+        "impressions": 21020,
+        "clicks": 1047,
+        "ctr": 4.98,
+        "cpc": 0.2,
+        "frequency": 1.3,
         "result_label": "Cliques",
-        "result_qty": 1087,
-        "result_cpr": 0.19
+        "result_qty": 754,
+        "result_cpr": 0.28
       },
       {
         "name": "vd_domingo_promo",
         "campaign": "[PROMO DOMINGO] [LEADS]",
-        "spend": 215.39,
-        "impressions": 14113,
-        "clicks": 544,
-        "ctr": 3.85,
-        "cpc": 0.4,
-        "frequency": 1.74,
+        "spend": 178.85,
+        "impressions": 10589,
+        "clicks": 363,
+        "ctr": 3.43,
+        "cpc": 0.49,
+        "frequency": 1.62,
         "result_label": "Leads",
-        "result_qty": 13,
-        "result_cpr": 16.57
+        "result_qty": 7,
+        "result_cpr": 25.55
       },
       {
         "name": "vd_happy_hour_01_04",
         "campaign": "[HAPPY HOUR 3.0] [ENGAJAMENTO]",
-        "spend": 1.24,
-        "impressions": 295,
-        "clicks": 6,
-        "ctr": 2.03,
-        "cpc": 0.21,
-        "frequency": 1.1,
+        "spend": 17.87,
+        "impressions": 4720,
+        "clicks": 52,
+        "ctr": 1.1,
+        "cpc": 0.34,
+        "frequency": 1.16,
         "result_label": "Engajamentos",
-        "result_qty": 146,
+        "result_qty": 2015,
         "result_cpr": 0.01
       },
       {
-        "name": "vd_almoço_3_jan",
-        "campaign": "[ALMOÇO FDS] [RESERVAS]",
-        "spend": 0.99,
-        "impressions": 55,
-        "clicks": 4,
-        "ctr": 7.27,
-        "cpc": 0.25,
+        "name": "vd_carne_de_onca_jul_26",
+        "campaign": "[CARNE DE ONÇA 2.0] [RESERVAS]",
+        "spend": 180.07,
+        "impressions": 6203,
+        "clicks": 247,
+        "ctr": 3.98,
+        "cpc": 0.73,
+        "frequency": 1.57,
+        "result_label": "Leads",
+        "result_qty": 7,
+        "result_cpr": 25.72
+      },
+      {
+        "name": "volta_open_wine",
+        "campaign": "[OPEN WINE] [RESERVAS]",
+        "spend": 20.53,
+        "impressions": 704,
+        "clicks": 26,
+        "ctr": 3.69,
+        "cpc": 0.79,
+        "frequency": 1.15,
+        "result_label": "Leads",
+        "result_qty": 0,
+        "result_cpr": 0
+      },
+      {
+        "name": "vd_happy_hour_23_07",
+        "campaign": "[HAPPY HOUR 3.0] [ENGAJAMENTO]",
+        "spend": 194.01,
+        "impressions": 69578,
+        "clicks": 1378,
+        "ctr": 1.98,
+        "cpc": 0.14,
+        "frequency": 1.43,
+        "result_label": "Engajamentos",
+        "result_qty": 36873,
+        "result_cpr": 0.01
+      },
+      {
+        "name": "melhor_open_wine",
+        "campaign": "[OPEN WINE] [RESERVAS]",
+        "spend": 111.23,
+        "impressions": 6572,
+        "clicks": 268,
+        "ctr": 4.08,
+        "cpc": 0.42,
+        "frequency": 1.36,
+        "result_label": "Leads",
+        "result_qty": 3,
+        "result_cpr": 37.08
+      },
+      {
+        "name": "volta_open_wine_set",
+        "campaign": "[OPEN WINE] [RESERVAS]",
+        "spend": 18.18,
+        "impressions": 955,
+        "clicks": 23,
+        "ctr": 2.41,
+        "cpc": 0.79,
+        "frequency": 1.13,
+        "result_label": "Leads",
+        "result_qty": 3,
+        "result_cpr": 6.06
+      },
+      {
+        "name": "VIDEO CHURRASCADA NOV/26",
+        "campaign": "[CHURRASCADA 01/11] [RESERVAS]",
+        "spend": 7.88,
+        "impressions": 691,
+        "clicks": 40,
+        "ctr": 5.79,
+        "cpc": 0.2,
         "frequency": 1.08,
         "result_label": "Leads",
         "result_qty": 0,
         "result_cpr": 0
       },
       {
-        "name": "vd_carne_de_onca_jul_26",
-        "campaign": "[CARNE DE ONÇA 2.0] [RESERVAS]",
-        "spend": 212.43,
-        "impressions": 9899,
-        "clicks": 355,
-        "ctr": 3.59,
-        "cpc": 0.6,
-        "frequency": 1.56,
-        "result_label": "Leads",
-        "result_qty": 9,
-        "result_cpr": 23.6
-      },
-      {
-        "name": "vd_almoço_4_jul",
-        "campaign": "[ALMOÇO FDS] [RESERVAS]",
-        "spend": 174.03,
-        "impressions": 9511,
-        "clicks": 634,
-        "ctr": 6.67,
-        "cpc": 0.27,
-        "frequency": 1.42,
-        "result_label": "Leads",
-        "result_qty": 13,
-        "result_cpr": 13.39
-      },
-      {
-        "name": "volta_open_wine",
-        "campaign": "[OPEN WINE] [RESERVAS]",
-        "spend": 114.67,
-        "impressions": 5409,
-        "clicks": 153,
-        "ctr": 2.83,
-        "cpc": 0.75,
-        "frequency": 1.44,
+        "name": "vd_niver_reservas_11_ago_25",
+        "campaign": "[NIVER] [RESERVAS]",
+        "spend": 150.02,
+        "impressions": 7042,
+        "clicks": 184,
+        "ctr": 2.61,
+        "cpc": 0.82,
+        "frequency": 1.61,
         "result_label": "Leads",
         "result_qty": 3,
-        "result_cpr": 38.22
+        "result_cpr": 50.01
       },
       {
-        "name": "vd_happy_hour_23_07",
-        "campaign": "[HAPPY HOUR 3.0] [ENGAJAMENTO]",
-        "spend": 208.54,
-        "impressions": 54992,
-        "clicks": 1221,
-        "ctr": 2.22,
-        "cpc": 0.17,
-        "frequency": 1.35,
-        "result_label": "Engajamentos",
-        "result_qty": 30617,
-        "result_cpr": 0.01
-      },
-      {
-        "name": "CHURRASCADA SET 26",
-        "campaign": "[CHURRASCADA 07/SET] [RESERVAS]",
-        "spend": 27.06,
-        "impressions": 2112,
-        "clicks": 75,
-        "ctr": 3.55,
-        "cpc": 0.36,
-        "frequency": 1.34,
-        "result_label": "Leads",
-        "result_qty": 1,
-        "result_cpr": 27.06
-      },
-      {
-        "name": "vd_niver_reservas_11_ago_25",
-        "campaign": "[NIVER] [RESERVAS]",
-        "spend": 11.74,
-        "impressions": 725,
-        "clicks": 37,
-        "ctr": 5.1,
-        "cpc": 0.32,
-        "frequency": 1.34,
-        "result_label": "Leads",
-        "result_qty": 0,
-        "result_cpr": 0
-      },
-      {
-        "name": "VIDEO CHURRASCADA SET 26",
-        "campaign": "[CHURRASCADA 07/SET] [RESERVAS]",
-        "spend": 122.94,
-        "impressions": 8245,
-        "clicks": 468,
-        "ctr": 5.68,
-        "cpc": 0.26,
-        "frequency": 1.42,
-        "result_label": "Leads",
-        "result_qty": 18,
-        "result_cpr": 6.83
-      },
-      {
-        "name": "vd_niver_reservas_set",
-        "campaign": "[NIVER] [RESERVAS]",
-        "spend": 98.25,
-        "impressions": 4527,
-        "clicks": 154,
-        "ctr": 3.4,
-        "cpc": 0.64,
-        "frequency": 1.55,
-        "result_label": "Leads",
-        "result_qty": 6,
-        "result_cpr": 16.38
-      },
-      {
-        "name": "melhor_open_wine",
-        "campaign": "[OPEN WINE] [RESERVAS]",
-        "spend": 40.49,
-        "impressions": 1906,
-        "clicks": 86,
-        "ctr": 4.51,
+        "name": "FEED REVEIILON",
+        "campaign": "[REVEILLON 2027] [VENDAS]",
+        "spend": 498.95,
+        "impressions": 31120,
+        "clicks": 1051,
+        "ctr": 3.38,
         "cpc": 0.47,
-        "frequency": 1.29,
-        "result_label": "Leads",
-        "result_qty": 0,
-        "result_cpr": 0
+        "frequency": 2.89,
+        "result_label": "Vendas",
+        "result_qty": 33,
+        "result_cpr": 15.12
       },
       {
-        "name": "vd_niver_reservas_11_ago_25",
-        "campaign": "[NIVER] [RESERVAS]",
-        "spend": 10.58,
-        "impressions": 468,
-        "clicks": 13,
-        "ctr": 2.78,
-        "cpc": 0.81,
-        "frequency": 1.29,
-        "result_label": "Leads",
-        "result_qty": 0,
-        "result_cpr": 0
-      },
-      {
-        "name": "VIDEO PASTRAMI 2 ED",
-        "campaign": "[2 FESTIVAL PASTRAMI] [RESERVAS]",
-        "spend": 44.48,
-        "impressions": 2092,
-        "clicks": 100,
-        "ctr": 4.78,
-        "cpc": 0.44,
-        "frequency": 1.23,
-        "result_label": "Leads",
-        "result_qty": 4,
-        "result_cpr": 11.12
-      },
-      {
-        "name": "feed_festival_pastrami",
-        "campaign": "[2 FESTIVAL PASTRAMI] [RESERVAS]",
-        "spend": 7.46,
-        "impressions": 490,
-        "clicks": 9,
-        "ctr": 1.84,
-        "cpc": 0.83,
-        "frequency": 1.34,
-        "result_label": "Leads",
-        "result_qty": 0,
-        "result_cpr": 0
+        "name": "FEED FESTIVAL PAO COM BOLINHO",
+        "campaign": "[FESTIVAL PAO COM BOLINHO] [ENGAJAMENTO]",
+        "spend": 149.96,
+        "impressions": 23169,
+        "clicks": 848,
+        "ctr": 3.66,
+        "cpc": 0.18,
+        "frequency": 1.86,
+        "result_label": "Engajamentos",
+        "result_qty": 1036,
+        "result_cpr": 0.14
       }
     ]
   },
   "google": {
-    "spend": 516.97,
-    "impressions": 13376,
-    "clicks": 557,
-    "ctr": 4.16,
-    "cpc": 0.93,
-    "conversions": 143,
-    "cpa": 3.62,
+    "spend": 511.65,
+    "impressions": 18806,
+    "clicks": 672,
+    "ctr": 3.57,
+    "cpc": 0.76,
+    "conversions": 148,
+    "cpa": 3.46,
     "campaigns": [
       {
         "name": "[REDE DE PESQUISAS] [2.0]",
         "type": "Search",
         "status": "Enabled",
-        "spend": 516.97,
-        "impressions": 13376,
-        "clicks": 557,
-        "ctr": 4.16,
-        "cpc": 0.93,
-        "conversions": 143
+        "spend": 511.65,
+        "impressions": 18806,
+        "clicks": 672,
+        "ctr": 3.57,
+        "cpc": 0.76,
+        "conversions": 148
       }
     ],
     "keywords": [
       {
         "keyword": "Restaurante em Curitiba",
         "match": "Exact",
-        "impressions": 8193,
-        "clicks": 320,
-        "ctr": 3.91,
-        "cpc": 0.94,
-        "conversions": 85
+        "impressions": 12861,
+        "clicks": 443,
+        "ctr": 3.44,
+        "cpc": 0.82,
+        "conversions": 102
       },
       {
         "keyword": "Bar Curitiba",
         "match": "Exact",
-        "impressions": 5183,
-        "clicks": 237,
-        "ctr": 4.57,
-        "cpc": 0.91,
-        "conversions": 58
+        "impressions": 5945,
+        "clicks": 229,
+        "ctr": 3.85,
+        "cpc": 0.64,
+        "conversions": 46
       }
     ],
     "search_terms": [
       {
         "term": "restaurante curitiba",
         "keyword": "—",
-        "impressions": 3158,
-        "clicks": 101,
-        "ctr": 3.2,
-        "cpc": 1.0
-      },
-      {
-        "term": "barzinho curitiba",
-        "keyword": "—",
-        "impressions": 802,
-        "clicks": 44,
-        "ctr": 5.49,
-        "cpc": 0.96
-      },
-      {
-        "term": "restaurantes em curitiba",
-        "keyword": "—",
-        "impressions": 720,
-        "clicks": 37,
-        "ctr": 5.14,
-        "cpc": 0.94
-      },
-      {
-        "term": "bar curitiba",
-        "keyword": "—",
-        "impressions": 798,
-        "clicks": 28,
-        "ctr": 3.51,
-        "cpc": 1.08
-      },
-      {
-        "term": "bares curitiba",
-        "keyword": "—",
-        "impressions": 1148,
-        "clicks": 44,
-        "ctr": 3.83,
-        "cpc": 0.67
-      },
-      {
-        "term": "bar em curitiba",
-        "keyword": "—",
-        "impressions": 530,
-        "clicks": 32,
-        "ctr": 6.04,
-        "cpc": 0.89
+        "impressions": 4887,
+        "clicks": 140,
+        "ctr": 2.86,
+        "cpc": 0.93
       },
       {
         "term": "restaurante curitiba perto de mim",
         "keyword": "—",
-        "impressions": 624,
-        "clicks": 24,
-        "ctr": 3.85,
-        "cpc": 1.15
+        "impressions": 891,
+        "clicks": 36,
+        "ctr": 4.04,
+        "cpc": 1.28
+      },
+      {
+        "term": "restaurantes em curitiba",
+        "keyword": "—",
+        "impressions": 1231,
+        "clicks": 47,
+        "ctr": 3.82,
+        "cpc": 0.67
       },
       {
         "term": "restaurantes curitiba",
         "keyword": "—",
-        "impressions": 913,
-        "clicks": 28,
-        "ctr": 3.07,
-        "cpc": 0.93
+        "impressions": 1436,
+        "clicks": 38,
+        "ctr": 2.65,
+        "cpc": 0.81
       },
       {
-        "term": "bares em curitiba",
+        "term": "bar curitiba",
         "keyword": "—",
-        "impressions": 618,
-        "clicks": 29,
-        "ctr": 4.69,
-        "cpc": 0.85
+        "impressions": 1029,
+        "clicks": 36,
+        "ctr": 3.5,
+        "cpc": 0.74
       },
       {
-        "term": "barzinhos em curitiba",
+        "term": "bares curitiba",
         "keyword": "—",
-        "impressions": 313,
-        "clicks": 20,
-        "ctr": 6.39,
-        "cpc": 1.12
+        "impressions": 1077,
+        "clicks": 35,
+        "ctr": 3.25,
+        "cpc": 0.63
       },
       {
-        "term": "lugares para comer curitiba",
+        "term": "bar em curitiba",
         "keyword": "—",
-        "impressions": 288,
-        "clicks": 19,
-        "ctr": 6.6,
-        "cpc": 0.99
+        "impressions": 540,
+        "clicks": 23,
+        "ctr": 4.26,
+        "cpc": 0.9
       },
       {
         "term": "restaurante em curitiba",
         "keyword": "—",
-        "impressions": 356,
-        "clicks": 11,
-        "ctr": 3.09,
-        "cpc": 0.94
+        "impressions": 770,
+        "clicks": 24,
+        "ctr": 3.12,
+        "cpc": 0.77
       },
       {
-        "term": "barzinho em curitiba",
+        "term": "barzinho curitiba",
         "keyword": "—",
-        "impressions": 206,
-        "clicks": 9,
-        "ctr": 4.37,
-        "cpc": 0.96
+        "impressions": 704,
+        "clicks": 36,
+        "ctr": 5.11,
+        "cpc": 0.41
+      },
+      {
+        "term": "bares em curitiba",
+        "keyword": "—",
+        "impressions": 763,
+        "clicks": 24,
+        "ctr": 3.15,
+        "cpc": 0.48
       },
       {
         "term": "onde comer em curitiba",
         "keyword": "—",
-        "impressions": 193,
-        "clicks": 10,
-        "ctr": 5.18,
-        "cpc": 0.77
+        "impressions": 239,
+        "clicks": 11,
+        "ctr": 4.6,
+        "cpc": 1.03
       },
       {
-        "term": "lugares para jantar em curitiba",
+        "term": "barzinhos em curitiba",
         "keyword": "—",
-        "impressions": 142,
-        "clicks": 7,
-        "ctr": 4.93,
-        "cpc": 0.79
-      },
-      {
-        "term": "onde jantar em curitiba",
-        "keyword": "—",
-        "impressions": 150,
-        "clicks": 7,
-        "ctr": 4.67,
-        "cpc": 0.76
-      },
-      {
-        "term": "restaurants curitiba",
-        "keyword": "—",
-        "impressions": 56,
-        "clicks": 4,
-        "ctr": 7.14,
-        "cpc": 1.26
+        "impressions": 422,
+        "clicks": 17,
+        "ctr": 4.03,
+        "cpc": 0.61
       },
       {
         "term": "lugares para comer em curitiba",
         "keyword": "—",
-        "impressions": 145,
-        "clicks": 7,
-        "ctr": 4.83,
-        "cpc": 0.66
+        "impressions": 132,
+        "clicks": 11,
+        "ctr": 8.33,
+        "cpc": 0.8
       },
       {
-        "term": "restaurante bom em curitiba",
+        "term": "onde jantar em curitiba",
         "keyword": "—",
-        "impressions": 28,
-        "clicks": 5,
-        "ctr": 17.86,
-        "cpc": 0.78
+        "impressions": 276,
+        "clicks": 11,
+        "ctr": 3.99,
+        "cpc": 0.72
       },
       {
-        "term": "lugar para comer em curitiba",
+        "term": "barzinho em curitiba",
         "keyword": "—",
-        "impressions": 23,
-        "clicks": 2,
-        "ctr": 8.7,
-        "cpc": 1.55
+        "impressions": 314,
+        "clicks": 14,
+        "ctr": 4.46,
+        "cpc": 0.47
       },
       {
         "term": "onde almoçar em curitiba",
         "keyword": "—",
-        "impressions": 143,
-        "clicks": 4,
-        "ctr": 2.8,
-        "cpc": 0.75
+        "impressions": 187,
+        "clicks": 9,
+        "ctr": 4.81,
+        "cpc": 0.67
       },
       {
-        "term": "lugar para almoçar em curitiba",
+        "term": "lugares para comer curitiba",
         "keyword": "—",
-        "impressions": 10,
-        "clicks": 1,
-        "ctr": 10.0,
-        "cpc": 2.42
+        "impressions": 421,
+        "clicks": 11,
+        "ctr": 2.61,
+        "cpc": 0.54
       },
       {
-        "term": "bar bom em curitiba",
-        "keyword": "—",
-        "impressions": 4,
-        "clicks": 3,
-        "ctr": 75.0,
-        "cpc": 0.74
-      },
-      {
-        "term": "lugar para comer curitiba",
-        "keyword": "—",
-        "impressions": 69,
-        "clicks": 2,
-        "ctr": 2.9,
-        "cpc": 1.06
-      },
-      {
-        "term": "restaurantes legais em curitiba",
-        "keyword": "—",
-        "impressions": 24,
-        "clicks": 2,
-        "ctr": 8.33,
-        "cpc": 0.98
-      },
-      {
-        "term": "pubs em curitiba",
-        "keyword": "—",
-        "impressions": 51,
-        "clicks": 1,
-        "ctr": 1.96,
-        "cpc": 1.96
-      },
-      {
-        "term": "barzinho legal em curitiba",
-        "keyword": "—",
-        "impressions": 16,
-        "clicks": 2,
-        "ctr": 12.5,
-        "cpc": 0.96
-      },
-      {
-        "term": "bares para ir em curitiba",
-        "keyword": "—",
-        "impressions": 9,
-        "clicks": 1,
-        "ctr": 11.11,
-        "cpc": 1.83
-      },
-      {
-        "term": "bar de curitiba",
-        "keyword": "—",
-        "impressions": 5,
-        "clicks": 2,
-        "ctr": 40.0,
-        "cpc": 0.85
-      },
-      {
-        "term": "restaurantes bons curitiba",
-        "keyword": "—",
-        "impressions": 20,
-        "clicks": 2,
-        "ctr": 10.0,
-        "cpc": 0.83
-      },
-      {
-        "term": "barzinhos legais em curitiba",
-        "keyword": "—",
-        "impressions": 20,
-        "clicks": 2,
-        "ctr": 10.0,
-        "cpc": 0.77
-      },
-      {
-        "term": "locais para almoçar em curitiba",
-        "keyword": "—",
-        "impressions": 3,
-        "clicks": 1,
-        "ctr": 33.33,
-        "cpc": 1.54
-      },
-      {
-        "term": "lugares em curitiba para comer",
-        "keyword": "—",
-        "impressions": 8,
-        "clicks": 2,
-        "ctr": 25.0,
-        "cpc": 0.7
-      },
-      {
-        "term": "lugares para beber em curitiba",
-        "keyword": "—",
-        "impressions": 30,
-        "clicks": 2,
-        "ctr": 6.67,
-        "cpc": 0.68
-      },
-      {
-        "term": "curitiba bar",
-        "keyword": "—",
-        "impressions": 47,
-        "clicks": 1,
-        "ctr": 2.13,
-        "cpc": 1.34
-      },
-      {
-        "term": "pub em curitiba",
-        "keyword": "—",
-        "impressions": 12,
-        "clicks": 1,
-        "ctr": 8.33,
-        "cpc": 1.27
-      },
-      {
-        "term": "onde almocar curitiba",
-        "keyword": "—",
-        "impressions": 3,
-        "clicks": 1,
-        "ctr": 33.33,
-        "cpc": 1.22
-      },
-      {
-        "term": "onde comer agora em curitiba",
-        "keyword": "—",
-        "impressions": 4,
-        "clicks": 1,
-        "ctr": 25.0,
-        "cpc": 1.12
-      },
-      {
-        "term": "lugar para jantar em curitiba",
-        "keyword": "—",
-        "impressions": 18,
-        "clicks": 1,
-        "ctr": 5.56,
-        "cpc": 1.02
-      },
-      {
-        "term": "onde comer em curitiba hoje",
-        "keyword": "—",
-        "impressions": 18,
-        "clicks": 1,
-        "ctr": 5.56,
-        "cpc": 0.96
-      },
-      {
-        "term": "restaurantes curitibas",
-        "keyword": "—",
-        "impressions": 3,
-        "clicks": 2,
-        "ctr": 66.67,
-        "cpc": 0.47
-      },
-      {
-        "term": "lugar legal para comer em curitiba",
-        "keyword": "—",
-        "impressions": 4,
-        "clicks": 1,
-        "ctr": 25.0,
-        "cpc": 0.92
-      },
-      {
-        "term": "restaurantes de curitiba",
-        "keyword": "—",
-        "impressions": 3,
-        "clicks": 1,
-        "ctr": 33.33,
-        "cpc": 0.87
-      },
-      {
-        "term": "onde comer curitiba",
-        "keyword": "—",
-        "impressions": 96,
-        "clicks": 2,
-        "ctr": 2.08,
-        "cpc": 0.42
-      },
-      {
-        "term": "lugares para jantar curitiba",
-        "keyword": "—",
-        "impressions": 12,
-        "clicks": 1,
-        "ctr": 8.33,
-        "cpc": 0.73
-      },
-      {
-        "term": "lugares pra comer em curitiba",
+        "term": "em que bar curitiba",
         "keyword": "—",
         "impressions": 1,
         "clicks": 1,
         "ctr": 100.0,
-        "cpc": 0.72
+        "cpc": 4.67
       },
       {
-        "term": "lugar bom para jantar em curitiba",
+        "term": "lugar para comer curitiba",
+        "keyword": "—",
+        "impressions": 124,
+        "clicks": 7,
+        "ctr": 5.65,
+        "cpc": 0.63
+      },
+      {
+        "term": "lugar para almoçar em curitiba",
+        "keyword": "—",
+        "impressions": 23,
+        "clicks": 2,
+        "ctr": 8.7,
+        "cpc": 1.54
+      },
+      {
+        "term": "onde comer curitiba",
+        "keyword": "—",
+        "impressions": 149,
+        "clicks": 5,
+        "ctr": 3.36,
+        "cpc": 0.57
+      },
+      {
+        "term": "lugares para jantar em curitiba",
+        "keyword": "—",
+        "impressions": 228,
+        "clicks": 8,
+        "ctr": 3.51,
+        "cpc": 0.35
+      },
+      {
+        "term": "onde jantar curitiba",
+        "keyword": "—",
+        "impressions": 11,
+        "clicks": 3,
+        "ctr": 27.27,
+        "cpc": 0.86
+      },
+      {
+        "term": "barzinhos curitiba",
+        "keyword": "—",
+        "impressions": 180,
+        "clicks": 5,
+        "ctr": 2.78,
+        "cpc": 0.48
+      },
+      {
+        "term": "restaurantes en curitiba",
+        "keyword": "—",
+        "impressions": 13,
+        "clicks": 2,
+        "ctr": 15.38,
+        "cpc": 1.17
+      },
+      {
+        "term": "restaurantes para jantar em curitiba",
+        "keyword": "—",
+        "impressions": 33,
+        "clicks": 3,
+        "ctr": 9.09,
+        "cpc": 0.76
+      },
+      {
+        "term": "bar curitibano",
+        "keyword": "—",
+        "impressions": 5,
+        "clicks": 1,
+        "ctr": 20.0,
+        "cpc": 2.28
+      },
+      {
+        "term": "bares legais em curitiba",
+        "keyword": "—",
+        "impressions": 76,
+        "clicks": 5,
+        "ctr": 6.58,
+        "cpc": 0.46
+      },
+      {
+        "term": "lugares para almoçar em curitiba",
+        "keyword": "—",
+        "impressions": 79,
+        "clicks": 3,
+        "ctr": 3.8,
+        "cpc": 0.67
+      },
+      {
+        "term": "restaurantes bons em curitiba",
+        "keyword": "—",
+        "impressions": 89,
+        "clicks": 2,
+        "ctr": 2.25,
+        "cpc": 0.99
+      },
+      {
+        "term": "onde jantar hoje em curitiba",
+        "keyword": "—",
+        "impressions": 23,
+        "clicks": 1,
+        "ctr": 4.35,
+        "cpc": 1.88
+      },
+      {
+        "term": "curitiba bares",
+        "keyword": "—",
+        "impressions": 18,
+        "clicks": 1,
+        "ctr": 5.56,
+        "cpc": 1.81
+      },
+      {
+        "term": "lugares bons para jantar em curitiba",
+        "keyword": "—",
+        "impressions": 8,
+        "clicks": 1,
+        "ctr": 12.5,
+        "cpc": 1.56
+      },
+      {
+        "term": "lugar bom para comer em curitiba",
+        "keyword": "—",
+        "impressions": 8,
+        "clicks": 1,
+        "ctr": 12.5,
+        "cpc": 1.55
+      },
+      {
+        "term": "restaurante bom em curitiba",
+        "keyword": "—",
+        "impressions": 52,
+        "clicks": 2,
+        "ctr": 3.85,
+        "cpc": 0.78
+      },
+      {
+        "term": "onde comer agora em curitiba",
+        "keyword": "—",
+        "impressions": 31,
+        "clicks": 4,
+        "ctr": 12.9,
+        "cpc": 0.38
+      },
+      {
+        "term": "locais para almoçar em curitiba",
+        "keyword": "—",
+        "impressions": 7,
+        "clicks": 1,
+        "ctr": 14.29,
+        "cpc": 1.53
+      },
+      {
+        "term": "restaurantes bons curitiba",
+        "keyword": "—",
+        "impressions": 23,
+        "clicks": 2,
+        "ctr": 8.7,
+        "cpc": 0.76
+      },
+      {
+        "term": "bons restaurantes curitiba",
+        "keyword": "—",
+        "impressions": 14,
+        "clicks": 3,
+        "ctr": 21.43,
+        "cpc": 0.5
+      },
+      {
+        "term": "bons restaurantes em curitiba",
+        "keyword": "—",
+        "impressions": 60,
+        "clicks": 3,
+        "ctr": 5.0,
+        "cpc": 0.49
+      },
+      {
+        "term": "restaurante legal em curitiba",
+        "keyword": "—",
+        "impressions": 13,
+        "clicks": 2,
+        "ctr": 15.38,
+        "cpc": 0.73
+      },
+      {
+        "term": "bar de curitiba",
+        "keyword": "—",
+        "impressions": 15,
+        "clicks": 2,
+        "ctr": 13.33,
+        "cpc": 0.69
+      },
+      {
+        "term": "restaurante para jantar em curitiba",
+        "keyword": "—",
+        "impressions": 42,
+        "clicks": 4,
+        "ctr": 9.52,
+        "cpc": 0.33
+      },
+      {
+        "term": "local para jantar em curitiba",
+        "keyword": "—",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 100.0,
+        "cpc": 1.26
+      },
+      {
+        "term": "restaurants curitiba",
+        "keyword": "—",
+        "impressions": 33,
+        "clicks": 1,
+        "ctr": 3.03,
+        "cpc": 1.23
+      },
+      {
+        "term": "dicas restaurantes curitiba",
+        "keyword": "—",
+        "impressions": 14,
+        "clicks": 1,
+        "ctr": 7.14,
+        "cpc": 1.23
+      },
+      {
+        "term": "curitiba restaurante",
+        "keyword": "—",
+        "impressions": 35,
+        "clicks": 1,
+        "ctr": 2.86,
+        "cpc": 1.2
+      },
+      {
+        "term": "restaurante curitiba proximo a mim",
         "keyword": "—",
         "impressions": 11,
         "clicks": 1,
         "ctr": 9.09,
-        "cpc": 0.72
+        "cpc": 1.2
       },
       {
-        "term": "bares de curitiba",
+        "term": "pubs em curitiba",
         "keyword": "—",
-        "impressions": 32,
-        "clicks": 1,
-        "ctr": 3.12,
-        "cpc": 0.71
+        "impressions": 57,
+        "clicks": 2,
+        "ctr": 3.51,
+        "cpc": 0.54
       },
       {
-        "term": "lugar para beber em curitiba",
+        "term": "onde comer hoje em curitiba",
         "keyword": "—",
-        "impressions": 3,
-        "clicks": 1,
-        "ctr": 33.33,
-        "cpc": 0.68
-      },
-      {
-        "term": "restaurante bons em curitiba",
-        "keyword": "—",
-        "impressions": 4,
-        "clicks": 1,
-        "ctr": 25.0,
-        "cpc": 0.65
+        "impressions": 19,
+        "clicks": 2,
+        "ctr": 10.53,
+        "cpc": 0.53
       }
     ]
   },
   "ga4": {
-    "sessions": 6088,
-    "users": 5405,
-    "new_users": 5226,
-    "pageviews": 6770,
-    "bounce_rate": 56.6,
-    "duration": "1m 5s",
-    "events": 36169,
-    "conversions": 2527,
+    "sessions": 6196,
+    "users": 5532,
+    "new_users": 5409,
+    "pageviews": 7118,
+    "bounce_rate": 53.37,
+    "duration": "1m 22s",
+    "events": 36415,
+    "conversions": 2933,
     "sources": [
       {
         "source": "google",
         "medium": "organic",
-        "sessions": 827,
-        "pct": 14.6
+        "sessions": 1367,
+        "pct": 23.0
       },
       {
         "source": "ig",
         "medium": "social",
-        "sessions": 541,
-        "pct": 9.6
-      },
-      {
-        "source": "meta_baca",
-        "medium": "vd_almoço_4_jul",
-        "sessions": 476,
-        "pct": 8.4
-      },
-      {
-        "source": "(direct)",
-        "medium": "(none)",
-        "sessions": 348,
-        "pct": 6.1
-      },
-      {
-        "source": "meta_av",
-        "medium": "vd_domingo_promo",
-        "sessions": 346,
-        "pct": 6.1
-      },
-      {
-        "source": "google",
-        "medium": "cpc",
-        "sessions": 342,
-        "pct": 6.0
-      },
-      {
-        "source": "ig",
-        "medium": "paid",
-        "sessions": 342,
-        "pct": 6.0
-      },
-      {
-        "source": "meta_av",
-        "medium": "vd_almoço_4_jul",
-        "sessions": 332,
-        "pct": 5.9
-      },
-      {
-        "source": "meta_batel",
-        "medium": "vd_promo_domingo",
-        "sessions": 242,
-        "pct": 4.3
-      },
-      {
-        "source": "meta_av",
-        "medium": "VIDEO CHURRASCADA SET 26",
-        "sessions": 227,
-        "pct": 4.0
-      },
-      {
-        "source": "meta_batel",
-        "medium": "vd_carne_de_onca_jul_2.0",
-        "sessions": 204,
-        "pct": 3.6
-      },
-      {
-        "source": "meta_av",
-        "medium": "vd_carne_de_onca_jul_26",
-        "sessions": 190,
-        "pct": 3.4
-      },
-      {
-        "source": "meta-batel",
-        "medium": "melhor_open_wine",
-        "sessions": 188,
-        "pct": 3.3
-      },
-      {
-        "source": "meta",
-        "medium": "melhor_open_wine",
-        "sessions": 179,
-        "pct": 3.2
-      },
-      {
-        "source": "meta_batel",
-        "medium": "NIVER AGOSTO",
-        "sessions": 166,
-        "pct": 2.9
-      },
-      {
-        "source": "meta_baca",
-        "medium": "vd_niver_11_ago",
-        "sessions": 131,
-        "pct": 2.3
-      },
-      {
-        "source": "meta_baca",
-        "medium": "QUINTA SERTANEJA",
-        "sessions": 99,
-        "pct": 1.7
-      },
-      {
-        "source": "l.facebook.com",
-        "medium": "referral",
-        "sessions": 92,
-        "pct": 1.6
+        "sessions": 682,
+        "pct": 11.5
       },
       {
         "source": "fb",
         "medium": "paid",
-        "sessions": 77,
-        "pct": 1.4
+        "sessions": 512,
+        "pct": 8.6
+      },
+      {
+        "source": "(direct)",
+        "medium": "(none)",
+        "sessions": 501,
+        "pct": 8.4
+      },
+      {
+        "source": "google",
+        "medium": "cpc",
+        "sessions": 372,
+        "pct": 6.3
+      },
+      {
+        "source": "meta",
+        "medium": "melhor_open_wine",
+        "sessions": 288,
+        "pct": 4.8
+      },
+      {
+        "source": "meta_baca",
+        "medium": "vd_almoço_4_jul",
+        "sessions": 274,
+        "pct": 4.6
+      },
+      {
+        "source": "META",
+        "medium": "VIDEO 08 OUTUBRO",
+        "sessions": 190,
+        "pct": 3.2
+      },
+      {
+        "source": "meta_av",
+        "medium": "vd_domingo_promo",
+        "sessions": 190,
+        "pct": 3.2
+      },
+      {
+        "source": "ig",
+        "medium": "paid",
+        "sessions": 150,
+        "pct": 2.5
+      },
+      {
+        "source": "meta_baca",
+        "medium": "vd_niver_11_ago",
+        "sessions": 148,
+        "pct": 2.5
+      },
+      {
+        "source": "meta_batel",
+        "medium": "vd_promo_domingo",
+        "sessions": 135,
+        "pct": 2.3
+      },
+      {
+        "source": "meta_batel",
+        "medium": "vd_carne_de_onca_jul_2.0",
+        "sessions": 123,
+        "pct": 2.1
+      },
+      {
+        "source": "meta",
+        "medium": "VIDEO MARCO",
+        "sessions": 117,
+        "pct": 2.0
+      },
+      {
+        "source": "meta_av",
+        "medium": "vd_niver_reservas_11_ago_25",
+        "sessions": 116,
+        "pct": 2.0
+      },
+      {
+        "source": "meta-batel",
+        "medium": "melhor_open_wine",
+        "sessions": 114,
+        "pct": 1.9
+      },
+      {
+        "source": "meta_batel",
+        "medium": "NIVER SETEMBRO",
+        "sessions": 114,
+        "pct": 1.9
+      },
+      {
+        "source": "meta_av",
+        "medium": "vd_carne_de_onca_jul_26",
+        "sessions": 108,
+        "pct": 1.8
       },
       {
         "source": "meta_bacacheri",
         "medium": "carne_de_onca_jul_26_2.0",
-        "sessions": 73,
-        "pct": 1.3
+        "sessions": 96,
+        "pct": 1.6
+      },
+      {
+        "source": "l.facebook.com",
+        "medium": "referral",
+        "sessions": 70,
+        "pct": 1.2
       }
     ],
     "event_list": [
       {
         "name": "form_start",
-        "count": 2759
+        "count": 1617
       },
       {
         "name": "click",
-        "count": 358
-      },
-      {
-        "name": "generate_lead",
-        "count": 303
+        "count": 496
       },
       {
         "name": "Clicou_wttp",
-        "count": 213
+        "count": 274
+      },
+      {
+        "name": "generate_lead",
+        "count": 233
       },
       {
         "name": "whatsapp_redirect",
-        "count": 151
+        "count": 116
       }
     ]
   },
