@@ -48,12 +48,31 @@ class Falha(Exception):
     pass
 
 
-def run_json(args, label, timeout=600):
+TEMPORARIOS = ("temporarily unavailable", "unknown error", "please retry", "rate limit", "too many calls",
+               "reduce the amount of data", "deadline", "unavailable", "timed out")
+
+
+def run_json(args, label, timeout=600, tentativas=4):
+    """Roda o script e devolve o JSON; repete com espera em erros temporários da API."""
+    import time
+    for n in range(tentativas):
+        try:
+            return _run_json(args, label, timeout)
+        except (Falha, subprocess.TimeoutExpired) as ex:
+            if n == tentativas - 1 or not any(t in str(ex).lower() for t in TEMPORARIOS + ("timeout",)):
+                raise
+            time.sleep(15 * (n + 1))
+
+
+def _run_json(args, label, timeout):
     r = subprocess.run([PY] + [str(a) for a in args], capture_output=True, text=True, timeout=timeout)
     out = r.stdout
     idx = [p for p in (out.find("["), out.find("{")) if p >= 0]
     if r.returncode != 0 or not idx:
-        raise Falha(f"{label}: {(r.stderr or out).strip()[-200:]}")
+        # Os scripts das skills imprimem o erro da API como JSON ("message") — mostra isso, não o log do token
+        import re
+        msg = re.search(r'"(?:message|error_user_msg|hint)"\s*:\s*"([^"]+)"', out + (r.stderr or ""))
+        raise Falha(f"{label}: {msg.group(1) if msg else (r.stderr or out).strip()[-200:]}")
     try:
         data = json.loads(out[min(idx):])
     except Exception as ex:

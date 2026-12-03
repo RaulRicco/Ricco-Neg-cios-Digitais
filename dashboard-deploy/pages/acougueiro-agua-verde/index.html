@@ -626,13 +626,14 @@ function montarFiltro(){
     $('f-custom').classList.remove('on');
     const x=PRESETS.find(q=>q.id===sel.value); if(x) aplicar(x.a,x.b);
   });
-  ['f-de','f-ate'].forEach(id=>$(id).addEventListener('change',aplicarCustom));
+  ['f-de','f-ate'].forEach(id=>$(id).addEventListener('change',()=>aplicarCustom(id)));
 }
-function aplicarCustom(){
+// Se a data inicial passar da final (ou vice-versa), a outra acompanha — nunca inverte o que a pessoa digitou
+function aplicarCustom(mudou){
   const de=$('f-de').value, ate=$('f-ate').value;
   if(!de||!ate) return;
-  let a=Math.max(0,idx(de)), b=Math.min(NDIAS-1,idx(ate));
-  if(a>b){[a,b]=[b,a]}
+  let a=Math.min(NDIAS-1,Math.max(0,idx(de))), b=Math.min(NDIAS-1,Math.max(0,idx(ate)));
+  if(a>b){ if(mudou==='f-ate') a=b; else b=a; }
   aplicar(a,b);
 }
 function aplicar(a,b){
