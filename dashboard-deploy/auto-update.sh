@@ -15,11 +15,10 @@ LOG="[$(date '+%Y-%m-%d %H:%M:%S')]"
 
 echo "$LOG ─── Iniciando atualização mensal do dashboard ───"
 
-# ── 1. Coleta dados (usa last_month por padrão) ──────────────────────────────
-echo "$LOG Coletando Meta Ads, Google Ads, GA4..."
-python3 "$DATA_FETCHER/fetch_acougueiro.py" --preset last_month
-
-echo "$LOG Dados coletados. JSON salvo em pages/acougueiro-agua-verde/data.json"
+# ── 1. Coleta dados diários de todos os clientes (dashboard v3, com filtro de data) ──
+# Gera pages/<slug>/dados.json de 2025-12-01 até ontem. Cliente que falhar mantém o arquivo anterior.
+echo "$LOG Coletando Meta Ads, Google Ads, GA4 de todos os clientes..."
+"$HOME/.claude/skills/.venv-ads/bin/python3" "$DATA_FETCHER/coletar_v3.py" --todos || echo "$LOG ATENÇÃO: algum cliente falhou (ver acima) — publicando os demais."
 
 # ── 2. Deploy no Cloudflare Pages ────────────────────────────────────────────
 echo "$LOG Publicando no Cloudflare Pages..."

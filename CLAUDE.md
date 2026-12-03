@@ -174,13 +174,17 @@ Para atualizar o relatório mensal de performance de vários/todos os clientes d
 
 Além dos relatórios HTML estáticos, cada cliente tem um dashboard interativo publicado no Cloudflare Pages (`ricco-dashboards`, domínio `dash.raulricco.com.br`) — pipeline **separado** dos relatórios, com fonte de dados própria (`dashboard-deploy/clientes.yaml`). Sempre que o usuário pedir "fechamento do mês" ou "relatório do mês anterior", isso inclui atualizar os dois, não só os HTMLs.
 
-**Atualizar um dashboard:** rodar `~/.claude/skills/.venv-ads/bin/python3 dashboard-deploy/data-fetcher/fetch_<cliente>.py --start AAAA-MM-01 --end AAAA-MM-DD` (mês fechado). Cada script já sabe puxar Meta Ads + Google Ads + GA4 e salva em `dashboard-deploy/pages/<slug>/data.json`.
+**Dashboard v3 (com filtro de data):** a página tem um seletor de período (meses fechados, últimos 7/30/90 dias, este ano, datas livres) e soma no navegador os dados diários de `pages/<slug>/dados.json`. Comparação ↑↓ é contra o mês anterior (filtro = mês inteiro) ou os N dias imediatamente antes. Alcance só aparece quando o filtro é um mês inteiro (não dá para somar alcance entre dias).
+
+**Atualizar os dashboards:** rodar `~/.claude/skills/.venv-ads/bin/python3 dashboard-deploy/data-fetcher/coletar_v3.py --todos` (ou `--slug <slug>`). Puxa Meta + Google Ads + GA4 dia a dia de 2025-12-01 até ontem e grava `dados.json`. Usa as contas e a regra de resultado (`extract_result`) do `fetch_<cliente>.py` de cada cliente, ligadas por `servicos` em `clientes.yaml`. Cliente que falha não é gravado (mantém o arquivo anterior) — use `--allow-partial` só conscientemente. **Não rodar mais `fetch_<cliente>.py` direto**: ele grava o `data.json` antigo, que a página v3 não lê.
+
+**Gerar as páginas (index.html):** `python3 dashboard-deploy/gerar_paginas.py` (todos) ou `--slug <slug>`, a partir de `dashboard-deploy/template/dashboard.html`. Só precisa rodar quando mudar o template ou adicionar cliente.
 
 **Publicar depois de atualizar todos os data.json:** dentro de `dashboard-deploy/worker`, rodar `npx wrangler pages deploy ../pages --project-name ricco-dashboards --commit-message "auto-update AAAA-MM" --branch main`. Um único deploy publica todos os clientes de uma vez.
 
-**Não confiar no crontab do sistema:** existe um `dashboard-deploy/auto-update.sh` cadastrado no crontab (dia 1, 06h), mas ele nunca gerou log em `/tmp/dashboard-update.log` e só cobre 1 cliente — tratar a atualização mensal do dashboard como manual.
+**Crontab:** `dashboard-deploy/auto-update.sh` (dia 1, 06h) roda `coletar_v3.py --todos` e publica. Ele já rodou de verdade em 01/12/2026 (na versão antiga, só Água Verde), mas confira o `gerado_em` dos `dados.json` antes de considerar a atualização feita.
 
-**Adicionar cliente novo:** copiar um `fetch_*.py` existente como base, ajustar `META_ACCOUNT`/`GADS_CUSTOMER`/`GA4_PROPERTY`, e cadastrar em `dashboard-deploy/clientes.yaml` (slug, senha, contas).
+**Adicionar cliente novo:** copiar um `fetch_*.py` existente como base, ajustar `META_ACCOUNT`/`GADS_CUSTOMER`/`GA4_PROPERTY`, cadastrar em `dashboard-deploy/clientes.yaml` (slug, senha, contas, servicos), rodar `coletar_v3.py --slug <slug>` e `gerar_paginas.py --slug <slug>`.
 
 ---
 
