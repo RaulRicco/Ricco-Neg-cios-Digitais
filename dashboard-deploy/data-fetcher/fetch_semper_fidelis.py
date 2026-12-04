@@ -13,6 +13,7 @@ GADS_READ    = SKILLS / "google-ads-ratos/scripts/read.py"
 
 OUT_DIR = Path(__file__).parent.parent / "pages/semper-fidelis"
 GADS_CUSTOMER  = "6779674397"
+GADS_LOGIN_CUSTOMER = "6779674397"  # conta não está sob a MCC 3362837746 — acesso direto
 
 FALHAS = []
 

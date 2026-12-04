@@ -52,20 +52,20 @@ TEMPORARIOS = ("temporarily unavailable", "unknown error", "please retry", "rate
                "reduce the amount of data", "deadline", "unavailable", "timed out")
 
 
-def run_json(args, label, timeout=600, tentativas=4):
+def run_json(args, label, timeout=600, tentativas=4, env=None):
     """Roda o script e devolve o JSON; repete com espera em erros temporários da API."""
     import time
     for n in range(tentativas):
         try:
-            return _run_json(args, label, timeout)
+            return _run_json(args, label, timeout, env)
         except (Falha, subprocess.TimeoutExpired) as ex:
             if n == tentativas - 1 or not any(t in str(ex).lower() for t in TEMPORARIOS + ("timeout",)):
                 raise
             time.sleep(15 * (n + 1))
 
 
-def _run_json(args, label, timeout):
-    r = subprocess.run([PY] + [str(a) for a in args], capture_output=True, text=True, timeout=timeout)
+def _run_json(args, label, timeout, env=None):
+    r = subprocess.run([PY] + [str(a) for a in args], capture_output=True, text=True, timeout=timeout, env=env)
     out = r.stdout
     idx = [p for p in (out.find("["), out.find("{")) if p >= 0]
     if r.returncode != 0 or not idx:
@@ -171,6 +171,10 @@ def coletar_meta(mod, s, e, dia, labels):
 def coletar_google(mod, s, e, dia):
     cid = mod.GADS_CUSTOMER.replace("-", "")
     gq = FETCH_DIR / "gaql.py"
+    # Conta fora da MCC padrão (acesso direto): o fetch_<cliente>.py define GADS_LOGIN_CUSTOMER
+    import os
+    login = getattr(mod, "GADS_LOGIN_CUSTOMER", "").replace("-", "")
+    genv = {**os.environ, "GOOGLE_ADS_LOGIN_CUSTOMER_ID": login} if login else None
     entre = f"segments.date BETWEEN '{s}' AND '{e}'"
     q_c = f"""SELECT segments.date, campaign.id, campaign.name, campaign.advertising_channel_type,
               metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.conversions
@@ -182,7 +186,7 @@ def coletar_google(mod, s, e, dia):
     q_s = f"""SELECT segments.date, search_term_view.search_term, metrics.impressions, metrics.clicks,
               metrics.cost_micros FROM search_term_view WHERE {entre} AND metrics.clicks > 0"""
     with ThreadPoolExecutor(max_workers=3) as ex:
-        fc, fk, fs = (ex.submit(run_json, [gq, cid, q], lbl) for q, lbl in
+        fc, fk, fs = (ex.submit(run_json, [gq, cid, q], lbl, env=genv) for q, lbl in
                       ((q_c, "Google campanhas"), (q_k, "Google palavras-chave"), (q_s, "Google termos")))
         rc, rk, rs = fc.result(), fk.result(), fs.result()
 
