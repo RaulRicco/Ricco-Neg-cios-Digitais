@@ -46,6 +46,12 @@ Todo comando que escreve aceita `--validate`, que simula na API sem aplicar.
 4. Se alguma campanha estiver em `MAXIMIZE_CONVERSION_VALUE` sem valor nas conversões, trocar para `MAXIMIZE_CONVERSIONS`. Senão ela trava e para de gastar (aconteceu na Floreria: R$0,47/dia com orçamento de R$10).
 5. `goals` de novo para conferir.
 
+## Falso positivo de política em palavra-chave
+
+Se `create.py keyword` der `POLICY_ERROR`, ver o motivo com `policy_violation_details`. Se for `is_exemptible: True` e o negócio for legítimo, recriar a palavra-chave com `exempt_policy_violation_keys` (policy_name + violating_text). Ela vai para revisão manual do Google.
+
+Caso real: "bar bom retiro" e "boteco bom retiro" foram barradas como RECREATIONAL_DRUGS, porque o Google associa "retiro" com retiro de ayahuasca. Registrar no histórico da auditoria e conferir a aprovação depois.
+
 ## Regras
 
 1. **Confirmar com o usuário antes de aplicar.** Na dúvida, rodar primeiro com `--validate`.
