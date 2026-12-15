@@ -168,6 +168,8 @@ Para atualizar o relatório mensal de performance de vários/todos os clientes d
 
 **Conferir contas com erro de permissão antes de excluir do relatório:** se uma conta der erro `ads_management or ads_read` na API, checar se o account_id está correto comparando `~/.claude/skills/meta-ads-ratos/contas.yaml` com `dashboard-deploy/clientes.yaml` (os dois cadastros podem divergir e um estar desatualizado) antes de assumir que é falta de acesso real.
 
+**Vínculo do Perfil da Empresa (GMN) no Google Ads importa as 19 fichas da carteira:** ao vincular o Perfil da Empresa (raulriccoads@gmail.com) a uma conta, o Google cria um conjunto `LOCATION_SYNC` com TODAS as fichas da conta GMN (outros clientes inclusive) — o anúncio pode mostrar endereço de outro cliente. Depois de vincular: deixar ativo na conta (customer_asset_set) só um `STATIC_LOCATION_GROUP` com o local do cliente e remover pela API a associação do conjunto de 19 (não apagar o vínculo, que é o que conta ligações/rotas como conversão). No painel, remover um remove os dois — fazer pela API. Conjunto com 0 locais = vínculo caiu, precisa revincular pelo painel. Corrigido em 15/12/2026: Bebedouro 356, Floreria, Quermesse Tiradentes; pendentes de revincular (0 locais): Balcão Savassi, Bebedouro Pampulha, Quermesse Bom Retiro, Quermesse Ecoville, Ameriparts.
+
 ---
 
 ## Dashboards interativos (dashboard-deploy/)
