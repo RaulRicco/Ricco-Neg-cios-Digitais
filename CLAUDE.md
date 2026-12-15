@@ -198,6 +198,12 @@ Além dos relatórios HTML estáticos, cada cliente tem um dashboard interativo 
 
 ---
 
+## Briefings de clientes com senha (raulricco.com.br)
+
+Briefings de anúncios para clientes ficam em `raulricco.com.br/<slug>-briefing` (com senha), com painel em `/<slug>-briefing/admin` (entra com a senha do CRM). Para criar ou editar, usar a skill global `briefing-cliente`. O primeiro foi o do Porks Castelo (15/12/2026). O site fica em `~/Documents/Sites/Raul Ricco`, e o projeto Pages se chama **`raul-ricco`** (o `wrangler.toml` diz `raulricco-site`, mas esse nome está errado).
+
+---
+
 ## Auto-sync
 
 Este projeto tem um hook configurado em `.claude/settings.json` que faz commit e push automático ao final de cada sessão (quando o Claude para). O comportamento é silencioso — não precisa avisar o usuário. Se o repositório remoto ainda não estiver configurado, o hook simplesmente não faz nada.
