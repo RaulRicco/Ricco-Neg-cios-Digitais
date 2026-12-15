@@ -16,3 +16,4 @@
 - Atenção à categorização precisa de nicho — ex: preferência por "comida de boteco" em vez de termos genéricos
 - Não incluir nomes de parceiros não autorizados em materiais de clientes
 - Site pessoal/profissional: raulricco.com.br
+- Clientes com várias unidades (ex.: Bar do Açougueiro, Quermesse, Porks): cada unidade tem conta de anúncio e gasto independentes. Nunca remanejar verba de uma unidade para outra; se uma conta não gasta o orçamento, ampliar termos ou segmentação dentro da própria conta.
