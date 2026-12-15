@@ -148,6 +148,12 @@ A pasta `templates/` contém modelos prontos pra reutilizar — nunca editar dir
 
 ---
 
+## Auditorias
+
+Toda auditoria (Google Ads, Meta Ads, SEO etc.) fica salva em `clientes/[cliente]/auditorias/auditoria-[plataforma]-[unidade]-AAAA-MM-DD.md`, com uma seção "Histórico de alterações aplicadas" no fim (o que mudou, quando, o que ainda falta e a data de reavaliação), para acompanhar a evolução entre auditorias.
+
+---
+
 ## Relatório de tráfego de todos os clientes (via API, sem CSV)
 
 Para atualizar o relatório mensal de performance de vários/todos os clientes de uma vez, preferir puxar os dados direto via API (skills `google-ads-ratos` e `meta-ads-ratos`) em vez de pedir CSV manual — é mais rápido para o volume de 20+ clientes.
