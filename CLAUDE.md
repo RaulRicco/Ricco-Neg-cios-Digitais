@@ -164,6 +164,8 @@ Para atualizar o relatório mensal de performance de vários/todos os clientes d
 
 **Período do relatório:** usar mês fechado, não `LAST_30_DAYS`. No `insights.py` da skill `meta-ads-ratos`, `--since`/`--until` são só para paginação temporal e NÃO fixam o período do relatório (a API ignora e cai no default `last_30d`) — o jeito certo é `--time-range '{"since":"2026-08-01","until":"2026-08-31"}'`. Sempre conferir `date_start`/`date_stop` no JSON retornado bate com o mês pedido antes de usar os números.
 
+**Configurações de campanha Google Ads** (metas de conversão, estratégia de lance, rede, geo, dispositivo, negativas em lote): usar a skill local `google-ads-config` (`.claude/skills/google-ads-config/scripts/config.py`), já que o `google-ads-ratos` não cobre esses ajustes.
+
 **Quebra por campanha na Meta:** `insights.py campaign --id <id>` espera o ID de UMA campanha específica. Para listar todas as campanhas de uma conta com métricas, usar `insights.py account --id act_XXX --level campaign --fields campaign_name,spend,...`.
 
 **Google Ads token expira periodicamente** — se der `invalid_grant`, rodar `~/.claude/skills/.venv-ads/bin/python3 setup.py oauth` dentro de `~/.claude/skills/google-ads-ratos/scripts/` para gerar um novo refresh token (abre o browser). O **GA4 tem o mesmo problema** (usado só no `dashboard-deploy/`) — reautorizar com `~/.claude/skills/.venv-ads/bin/python3 ~/.claude/skills/ga4-ratos/scripts/auth.py`.
