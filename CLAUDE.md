@@ -204,6 +204,12 @@ Briefings de anúncios para clientes ficam em `raulricco.com.br/<slug>-briefing`
 
 ---
 
+## Motions de artes (Reels/Stories)
+
+Para transformar arte estática de evento em motion, usar a skill local `motion-arte` (foto limpa via Higgsfield, textos reposicionados na safe zone de Reels, CTA "Clique abaixo e reserve" com seta, música de `~/Documents/Músicas/`). Projeto Remotion em `~/Documents/Edição de Vídeo/Projeto` (peças em `src/MotionArte/pecas/`); vídeos finais em `clientes/<cliente>/criativos/motion-<evento>-<DD-MM>.mp4`.
+
+---
+
 ## Auto-sync
 
 Este projeto tem um hook configurado em `.claude/settings.json` que faz commit e push automático ao final de cada sessão (quando o Claude para). O comportamento é silencioso — não precisa avisar o usuário. Se o repositório remoto ainda não estiver configurado, o hook simplesmente não faz nada.
